@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "groups": {
+    "listing": [
+      "ll=ls -alF",
+      "la=ls -A",
+      "l=ls -CF",
+      "lt=ls -alFtr",
+      "lsize=ls -alFSh",
+      "ldir=ls -d */"
+    ],
+    "grep": [
+      "grep=grep --color=auto",
+      "gv=grep -v",
+      "gcontext=grep -n -C 3"
+    ],
+    "git": [
+      "gs=git status --short --branch",
+      "gd=git diff",
+      "gds=git diff --stat",
+      "gl=git log --oneline --decorate -n 20",
+      "gco=git checkout",
+      "gp=git pull --ff-only",
+      "gc=git commit"
+    ],
+    "safety": [
+      "rm=rm -I --preserve-root",
+      "cp=cp -i",
+      "mv=mv -i",
+      "mkdir=mkdir -p"
+    ],
+    "archives": [
+      "ltar=tar -tf",
+      "lzip=unzip -l",
+      "lgz=gzip -l"
+    ]
+  }
+}
